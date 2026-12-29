@@ -2,7 +2,7 @@
 
 Personal portfolio of **Shashank Kesarwani**, Performance Marketing Specialist based in Mumbai.
 
-**Live site:** https://sonu9633.github.io/portfolio/
+**Live site:** https://shashankkesarwani.github.io/portfolio/
 
 ## What's inside
 - Performance marketing work across Meta Ads and Google Ads
